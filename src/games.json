@@ -1,0 +1,44 @@
+[
+  {
+    "id": "2048",
+    "title": "2048",
+    "description": "Join the numbers and get to the 2048 tile!",
+    "thumbnail": "https://picsum.photos/seed/2048/400/225",
+    "iframeUrl": "https://play2048.co/"
+  },
+  {
+    "id": "tetris",
+    "title": "Tetris",
+    "description": "The classic block-stacking puzzle game.",
+    "thumbnail": "https://picsum.photos/seed/tetris/400/225",
+    "iframeUrl": "https://tetris.com/play-tetris"
+  },
+  {
+    "id": "flappy-bird",
+    "title": "Flappy Bird",
+    "description": "Navigate the bird through the pipes.",
+    "thumbnail": "https://picsum.photos/seed/bird/400/225",
+    "iframeUrl": "https://flappybird.io/"
+  },
+  {
+    "id": "snake",
+    "title": "Snake",
+    "description": "Classic snake game. Eat the apples and grow longer.",
+    "thumbnail": "https://picsum.photos/seed/snake/400/225",
+    "iframeUrl": "https://www.google.com/logos/2010/pacman10-i.html"
+  },
+  {
+    "id": "pacman",
+    "title": "Pac-Man",
+    "description": "The arcade classic. Avoid the ghosts and eat the dots.",
+    "thumbnail": "https://picsum.photos/seed/pacman/400/225",
+    "iframeUrl": "https://macek.github.io/google_pacman/"
+  },
+  {
+    "id": "dino-run",
+    "title": "Dino Run",
+    "description": "The classic Chrome dinosaur game.",
+    "thumbnail": "https://picsum.photos/seed/dino/400/225",
+    "iframeUrl": "https://chromedino.com/"
+  }
+]
